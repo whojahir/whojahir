@@ -101,3 +101,7 @@ Completed an accessibility and metadata pass for the profile artwork.
 ## 2025-12-14
 
 Documented the profile architecture and completed the annual consistency review.
+
+## 2024-01-14
+
+Created the initial developer profile README with a focused full-stack introduction.
