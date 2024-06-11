@@ -301,3 +301,7 @@ Continued documenting the engineering practices, project decisions, and delivery
 ## 2024-06-07 — Improve service-layer separation notes
 
 Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
+
+## 2024-06-11 — Review caching strategies for external APIs
+
+Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
