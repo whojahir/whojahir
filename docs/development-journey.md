@@ -173,3 +173,7 @@ Improved loading, empty-state, and validation feedback patterns.
 ## 2024-09-08
 
 Connected live application links with maintained source code.
+
+## 2024-09-22
+
+Reviewed project structure for clear separation of frontend and backend concerns.
