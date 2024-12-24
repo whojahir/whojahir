@@ -885,3 +885,7 @@ Expanded the engineering record with focused implementation guidance and verific
 ## 2024-12-13 — Expand data-validation documentation
 
 Expanded the engineering record with focused implementation guidance and verification notes for the professional developer profile.
+
+## 2024-12-24 — Improve external API integration notes
+
+Expanded the engineering record with focused implementation guidance and verification notes for the professional developer profile.
