@@ -17,3 +17,7 @@ Refined the About section around practical full-stack engineering and maintainab
 ## 2025-02-23
 
 Organized frontend technologies into a clear React and JavaScript-focused stack.
+
+## 2025-03-09
+
+Documented backend services built with Node.js, Express, MongoDB, and JWT.
