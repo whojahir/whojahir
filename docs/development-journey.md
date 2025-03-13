@@ -477,3 +477,7 @@ Continued documenting the engineering practices, project decisions, and delivery
 ## 2025-02-28 — Improve weather data normalization
 
 Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
+
+## 2025-03-13 — Add notification workflow guidance
+
+Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
