@@ -25,3 +25,7 @@ Documented backend services built with Node.js, Express, MongoDB, and JWT.
 ## 2025-03-23
 
 Added development tooling and deployment workflow details for a professional repository.
+
+## 2025-04-06
+
+Structured Selected Work with concise project outcomes, technology stacks, and source links.
