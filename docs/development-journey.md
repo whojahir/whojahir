@@ -513,3 +513,7 @@ Continued documenting the engineering practices, project decisions, and delivery
 ## 2025-04-21 — Improve responsive component guidelines
 
 Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
+
+## 2025-04-25 — Add deployment troubleshooting notes
+
+Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
