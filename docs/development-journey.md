@@ -517,3 +517,7 @@ Continued documenting the engineering practices, project decisions, and delivery
 ## 2025-04-25 — Add deployment troubleshooting notes
 
 Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
+
+## 2025-05-06 — Review MongoDB indexing recommendations
+
+Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
