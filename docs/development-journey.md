@@ -37,3 +37,7 @@ Improved project descriptions around responsive interfaces and event-driven Java
 ## 2025-05-04
 
 Added focused documentation for local persistence and dynamic DOM updates.
+
+## 2025-05-18
+
+Enhanced the visual consistency of technology badges across the profile.
