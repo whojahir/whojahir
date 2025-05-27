@@ -533,3 +533,7 @@ Continued documenting the engineering practices, project decisions, and delivery
 ## 2025-05-23 — Document environment configuration workflow
 
 Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
+
+## 2025-05-27 — Improve service-layer separation notes
+
+Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
