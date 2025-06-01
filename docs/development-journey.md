@@ -41,3 +41,7 @@ Added focused documentation for local persistence and dynamic DOM updates.
 ## 2025-05-18
 
 Enhanced the visual consistency of technology badges across the profile.
+
+## 2025-06-01
+
+Reviewed accessibility and semantic structure throughout the profile README.
