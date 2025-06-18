@@ -553,3 +553,7 @@ Continued documenting the engineering practices, project decisions, and delivery
 ## 2025-06-12 — Improve loading and empty-state patterns
 
 Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
+
+## 2025-06-18 — Document reusable component conventions
+
+Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
