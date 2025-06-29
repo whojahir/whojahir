@@ -49,3 +49,7 @@ Reviewed accessibility and semantic structure throughout the profile README.
 ## 2025-06-15
 
 Refined mobile presentation and confirmed the layout remains clean on smaller screens.
+
+## 2025-06-29
+
+Connected live project demonstrations with their corresponding source repositories.
