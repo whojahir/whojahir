@@ -565,3 +565,7 @@ Continued documenting the engineering practices, project decisions, and delivery
 ## 2025-07-03 — Add release verification checklist
 
 Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
+
+## 2025-07-04 — Improve code review guidelines
+
+Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
