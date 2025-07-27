@@ -57,3 +57,7 @@ Connected live project demonstrations with their corresponding source repositori
 ## 2025-07-13
 
 Added automated GitHub metrics to provide transparent development activity snapshots.
+
+## 2025-07-27
+
+Improved contribution visualization with current and longest streak cards.
