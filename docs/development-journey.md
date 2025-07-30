@@ -577,3 +577,7 @@ Continued documenting the engineering practices, project decisions, and delivery
 ## 2025-07-22 — Refine responsive typography guidance
 
 Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
+
+## 2025-07-30 — Document data-model relationships
+
+Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
