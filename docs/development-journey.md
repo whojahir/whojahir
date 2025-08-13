@@ -585,3 +585,7 @@ Continued documenting the engineering practices, project decisions, and delivery
 ## 2025-08-04 — Improve image upload handling notes
 
 Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
+
+## 2025-08-13 — Review dependency management practices
+
+Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
