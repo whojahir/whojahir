@@ -65,3 +65,7 @@ Improved contribution visualization with current and longest streak cards.
 ## 2025-08-10
 
 Integrated an always-visible Contribution Snake visualization.
+
+## 2025-08-24
+
+Added language usage statistics to present the technical composition of the repository.
