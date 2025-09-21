@@ -73,3 +73,7 @@ Added language usage statistics to present the technical composition of the repo
 ## 2025-09-07
 
 Developed a structured achievements and milestones card from repository data.
+
+## 2025-09-21
+
+Refined achievement labels so they communicate verified metrics rather than generic claims.
