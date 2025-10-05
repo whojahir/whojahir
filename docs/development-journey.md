@@ -77,3 +77,7 @@ Developed a structured achievements and milestones card from repository data.
 ## 2025-09-21
 
 Refined achievement labels so they communicate verified metrics rather than generic claims.
+
+## 2025-10-05
+
+Reviewed the selected-project portfolio for clarity, credibility, and consistent formatting.
