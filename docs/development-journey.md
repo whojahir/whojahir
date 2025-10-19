@@ -81,3 +81,7 @@ Refined achievement labels so they communicate verified metrics rather than gene
 ## 2025-10-05
 
 Reviewed the selected-project portfolio for clarity, credibility, and consistent formatting.
+
+## 2025-10-19
+
+Improved the Connect section with consistent links to professional and social profiles.
