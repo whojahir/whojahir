@@ -85,3 +85,7 @@ Reviewed the selected-project portfolio for clarity, credibility, and consistent
 ## 2025-10-19
 
 Improved the Connect section with consistent links to professional and social profiles.
+
+## 2025-11-02
+
+Optimized profile image loading and sizing for a faster, more focused presentation.
