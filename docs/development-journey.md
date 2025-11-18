@@ -649,3 +649,7 @@ Continued documenting the engineering practices, project decisions, and delivery
 ## 2025-11-17 — Update frontend accessibility checklist
 
 Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
+
+## 2025-11-18 — Document environment configuration workflow
+
+Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
