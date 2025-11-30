@@ -93,3 +93,7 @@ Optimized profile image loading and sizing for a faster, more focused presentati
 ## 2025-11-16
 
 Prepared a polished dark visual system across all profile graphics.
+
+## 2025-11-30
+
+Completed an accessibility and metadata pass for the profile artwork.
