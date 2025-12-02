@@ -661,3 +661,7 @@ Continued documenting the engineering practices, project decisions, and delivery
 ## 2025-11-26 — Review caching strategies for external APIs
 
 Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
+
+## 2025-12-02 — Add regression testing recommendations
+
+Continued documenting the engineering practices, project decisions, and delivery improvements behind the professional developer profile.
