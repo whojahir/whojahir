@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="430" viewBox="0 0 700 430" role="img" aria-labelledby="title desc">
+  <title id="title">Jahir Hossain — MERN Stack Developer</title>
+  <desc id="desc">A clean, professional dark mobile developer banner for Jahir Hossain with a monogram and MERN stack.</desc>
+  <defs>
+    <linearGradient id="mbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080c12"/>
+      <stop offset=".62" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="mglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2563eb" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="maccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="mring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="mmark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <pattern id="mgrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8b949e" stroke-opacity=".065"/>
+    </pattern>
+    <filter id="mshadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#010409" flood-opacity=".62"/>
+    </filter>
+  </defs>
+
+  <rect width="700" height="430" rx="16" fill="url(#mbg)"/>
+  <rect width="700" height="430" rx="16" fill="url(#mgrid)"/>
+  <circle cx="585" cy="95" r="205" fill="url(#mglow)"/>
+  <path d="M0 0H700V4H0z" fill="url(#maccent)"/>
+
+  <g transform="translate(595 91)" filter="url(#mshadow)">
+    <circle r="61" fill="#0d1117" stroke="#30363d"/>
+    <circle r="55" fill="none" stroke="url(#mring)" stroke-width="2.5"/>
+    <circle r="45" fill="url(#mmark)" fill-opacity=".1" stroke="#58a6ff" stroke-opacity=".22"/>
+    <path d="M-29-18-45 0l16 18M29-18 45 0 29 18" fill="none" stroke="#58a6ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".82"/>
+    <text x="0" y="10" text-anchor="middle" fill="#f0f6fc" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="25" font-weight="800">JH</text>
+  </g>
+
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <g transform="translate(40 52)">
+      <rect width="4" height="24" rx="2" fill="url(#maccent)"/>
+      <text x="18" y="12" fill="#58a6ff" font-size="13" font-weight="750" letter-spacing="2">FULL-STACK DEVELOPER</text>
+      <text x="18" y="30" fill="#6e7681" font-size="11" font-weight="600" letter-spacing="1.15">MERN STACK · B.TECH IT</text>
+    </g>
+
+    <text x="36" y="151" fill="#f0f6fc" font-size="47" font-weight="790" letter-spacing="-1.3">Jahir Hossain</text>
+    <text x="40" y="198" fill="#c9d1d9" font-size="19" font-weight="550">I build dependable web products with</text>
+    <text x="40" y="226" fill="#c9d1d9" font-size="19" font-weight="550">thoughtful interfaces and clean APIs.</text>
+
+    <g transform="translate(40 257)" font-size="13" font-weight="700">
+      <rect width="78" height="33" rx="8" fill="#58a6ff" fill-opacity=".1" stroke="#58a6ff" stroke-opacity=".3"/>
+      <circle cx="16" cy="16.5" r="4" fill="#58a6ff"/><text x="28" y="22" fill="#c9d1d9">React</text>
+      <rect x="88" width="95" height="33" rx="8" fill="#58a6ff" fill-opacity=".08" stroke="#8b949e" stroke-opacity=".2"/>
+      <circle cx="104" cy="16.5" r="4" fill="#8b5cf6"/><text x="116" y="22" fill="#c9d1d9">Node.js</text>
+      <rect x="193" width="94" height="33" rx="8" fill="#58a6ff" fill-opacity=".08" stroke="#8b949e" stroke-opacity=".2"/>
+      <circle cx="209" cy="16.5" r="4" fill="#3fb950"/><text x="221" y="22" fill="#c9d1d9">Express</text>
+      <rect x="297" width="110" height="33" rx="8" fill="#58a6ff" fill-opacity=".08" stroke="#8b949e" stroke-opacity=".2"/>
+      <circle cx="313" cy="16.5" r="4" fill="#a371f7"/><text x="325" y="22" fill="#c9d1d9">MongoDB</text>
+      <rect x="417" width="62" height="33" rx="8" fill="#58a6ff" fill-opacity=".08" stroke="#8b949e" stroke-opacity=".2"/>
+      <circle cx="433" cy="16.5" r="4" fill="#d29922"/><text x="445" y="22" fill="#c9d1d9">JWT</text>
+    </g>
+
+    <g transform="translate(40 324)">
+      <rect width="620" height="76" rx="12" fill="#0d1117" fill-opacity=".76" stroke="#30363d"/>
+      <text x="20" y="22" fill="#6e7681" font-size="10" font-weight="750" letter-spacing="1.4">CURRENT BUILD</text>
+      <text x="20" y="45" fill="#f0f6fc" font-size="15" font-weight="680">Production-minded MERN applications</text>
+      <text x="20" y="64" fill="#8b949e" font-size="11">Clean interfaces · Reliable APIs · Secure data</text>
+      <g transform="translate(480 21)">
+        <circle r="17" fill="#3fb950" fill-opacity=".11" stroke="#3fb950" stroke-opacity=".28"/>
+        <circle r="5" fill="#3fb950"/>
+      </g>
+    </g>
+  </g>
+</svg>

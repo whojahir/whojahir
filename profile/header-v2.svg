@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Jahir Hossain — MERN Stack Developer</title>
+  <desc id="desc">A clean, professional dark developer banner for Jahir Hossain with a monogram, MERN stack, and development focus.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080c12"/>
+      <stop offset=".58" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="blue-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2563eb" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset=".55" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#8b949e" stroke-opacity=".065"/>
+    </pattern>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="15" flood-color="#010409" flood-opacity=".62"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <circle cx="1040" cy="115" r="250" fill="url(#violet-glow)"/>
+  <circle cx="330" cy="120" r="280" fill="url(#blue-glow)"/>
+  <path d="M0 0H1200V4H0z" fill="url(#accent)"/>
+  <path d="M850 0H1200V320H1010C930 239 878 140 850 0Z" fill="#161b22" fill-opacity=".3"/>
+
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <g transform="translate(62 58)">
+      <rect width="4" height="24" rx="2" fill="url(#accent)"/>
+      <text x="18" y="12" fill="#58a6ff" font-size="13" font-weight="750" letter-spacing="2.3">FULL-STACK DEVELOPER</text>
+      <text x="18" y="29" fill="#6e7681" font-size="11" font-weight="600" letter-spacing="1.25">MERN STACK · B.TECH IT</text>
+    </g>
+
+    <text x="58" y="139" fill="#f0f6fc" font-size="62" font-weight="790" letter-spacing="-1.8">Jahir Hossain</text>
+    <text x="62" y="181" fill="#c9d1d9" font-size="21" font-weight="550">I build dependable web products with</text>
+    <text x="62" y="211" fill="#c9d1d9" font-size="21" font-weight="550">thoughtful interfaces and clean APIs.</text>
+
+    <g transform="translate(62 242)">
+      <rect width="1088" height="48" rx="10" fill="#0d1117" fill-opacity=".74" stroke="#30363d"/>
+      <g transform="translate(22 12)" font-size="10" font-weight="750" letter-spacing="1.25">
+        <text x="0" y="10" fill="#6e7681">FRONTEND</text>
+        <text x="0" y="29" fill="#f0f6fc" font-size="13" font-weight="650" letter-spacing="0">React · JavaScript</text>
+        <line x1="205" y1="0" x2="205" y2="28" stroke="#30363d"/>
+        <text x="229" y="10" fill="#6e7681">BACKEND</text>
+        <text x="229" y="29" fill="#f0f6fc" font-size="13" font-weight="650" letter-spacing="0">Node.js · Express</text>
+        <line x1="412" y1="0" x2="412" y2="28" stroke="#30363d"/>
+        <text x="436" y="10" fill="#6e7681">DATABASE</text>
+        <text x="436" y="29" fill="#f0f6fc" font-size="13" font-weight="650" letter-spacing="0">MongoDB · JWT</text>
+        <line x1="619" y1="0" x2="619" y2="28" stroke="#30363d"/>
+        <text x="643" y="10" fill="#6e7681">WORKFLOW</text>
+        <text x="643" y="29" fill="#f0f6fc" font-size="13" font-weight="650" letter-spacing="0">REST APIs · Git · Testing</text>
+      </g>
+      <g transform="translate(1045 24)">
+        <circle r="5" fill="#3fb950"/>
+        <circle r="9" fill="none" stroke="#3fb950" stroke-opacity=".24"/>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(1010 118)" filter="url(#shadow)">
+    <circle r="76" fill="#0d1117" stroke="#30363d"/>
+    <circle r="69" fill="none" stroke="url(#ring)" stroke-width="2.5"/>
+    <circle r="57" fill="url(#mark)" fill-opacity=".1" stroke="#58a6ff" stroke-opacity=".22"/>
+    <path d="M-39-24-61 0l22 24M39-24 61 0 39 24" fill="none" stroke="#58a6ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".82"/>
+    <text x="0" y="13" text-anchor="middle" fill="#f0f6fc" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="32" font-weight="800" letter-spacing="-1">JH</text>
+    <circle cx="-69" cy="0" r="3" fill="#8b5cf6"/>
+    <circle cx="69" cy="0" r="3" fill="#58a6ff"/>
+    <path d="M-43 76a76 76 0 0 1 86 0" fill="none" stroke="#58a6ff" stroke-opacity=".35" stroke-width="2"/>
+  </g>
+</svg>
