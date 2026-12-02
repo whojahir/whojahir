@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="./profile/header.svg" alt="Jahir Hossain — MERN Stack Developer" width="100%" />
+<picture>
+  <source media="(max-width: 640px)" srcset="./profile/header-mobile.svg" />
+  <source media="(min-width: 641px)" srcset="./profile/header.svg" />
+  <img src="./profile/header.svg" alt="Jahir Hossain — MERN Stack Developer" width="100%" />
+</picture>
 
 <p>
   <a href="https://whojahirgithubio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>

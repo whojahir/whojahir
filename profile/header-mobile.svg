@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="390" viewBox="0 0 700 390" role="img" aria-labelledby="title description">
+  <title id="title">Jahir Hossain — MERN Stack Developer</title>
+  <desc id="description">Professional mobile identity banner for Jahir Hossain, a MERN Stack Developer.</desc>
+  <defs>
+    <linearGradient id="mobile-background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+  </defs>
+
+  <rect width="700" height="390" rx="14" fill="url(#mobile-background)" />
+  <rect x="0.75" y="0.75" width="698.5" height="388.5" rx="13.25" fill="none" stroke="#30363d" stroke-width="1.5" />
+  <rect width="700" height="4" rx="2" fill="#58a6ff" />
+
+  <g font-family="Inter, ui-sans-serif, system-ui, sans-serif">
+    <text x="42" y="78" fill="#58a6ff" font-size="19" font-weight="700" letter-spacing="2.4">MERN STACK DEVELOPER</text>
+    <text x="38" y="158" fill="#f0f6fc" font-size="48" font-weight="750">Jahir Hossain</text>
+    <text x="42" y="205" fill="#8b949e" font-size="23">Practical, secure, and maintainable</text>
+    <text x="42" y="238" fill="#8b949e" font-size="23">web applications.</text>
+  </g>
+
+  <g transform="translate(42 287)" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="600">
+    <text x="0" y="14" fill="#c9d1d9">React</text>
+    <text x="86" y="14" fill="#c9d1d9">Node.js</text>
+    <text x="197" y="14" fill="#c9d1d9">Express</text>
+    <text x="322" y="14" fill="#c9d1d9">MongoDB</text>
+  </g>
+
+  <g transform="translate(42 340)" font-family="Inter, ui-sans-serif, system-ui, sans-serif">
+    <text x="0" y="0" fill="#6e7681" font-size="15" font-weight="700" letter-spacing="1.5">CURRENT FOCUS</text>
+    <text x="0" y="31" fill="#f0f6fc" font-size="19" font-weight="650">Full-stack MERN development</text>
+  </g>
+</svg>

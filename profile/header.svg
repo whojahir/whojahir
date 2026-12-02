@@ -1,62 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title description">
   <title id="title">Jahir Hossain — MERN Stack Developer</title>
-  <desc id="description">Professional dark identity banner for Jahir Hossain, a MERN Stack Developer focused on practical, secure, and maintainable web applications.</desc>
+  <desc id="description">Professional dark identity banner for Jahir Hossain, a MERN Stack Developer.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="desktop-background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0d1117" />
       <stop offset="100%" stop-color="#161b22" />
     </linearGradient>
   </defs>
 
-  <rect width="1200" height="300" rx="16" fill="url(#background)" />
-  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="15.25" fill="none" stroke="#30363d" stroke-width="1.5" />
-  <rect x="0" y="0" width="1200" height="4" rx="2" fill="#58a6ff" />
-
-  <g transform="translate(66 65)">
-    <rect width="82" height="82" rx="14" fill="#21262d" stroke="#30363d" stroke-width="1.5" />
-    <text x="41" y="53" fill="#f0f6fc" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="29" font-weight="750" text-anchor="middle">JH</text>
-    <circle cx="68" cy="14" r="7" fill="#3fb950" stroke="#0d1117" stroke-width="4" />
-  </g>
+  <rect width="1200" height="280" rx="14" fill="url(#desktop-background)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="13.25" fill="none" stroke="#30363d" stroke-width="1.5" />
+  <rect width="1200" height="4" rx="2" fill="#58a6ff" />
 
   <g font-family="Inter, ui-sans-serif, system-ui, sans-serif">
-    <text x="182" y="83" fill="#58a6ff" font-size="13" font-weight="700" letter-spacing="2.3">MERN STACK DEVELOPER</text>
-    <text x="178" y="146" fill="#f0f6fc" font-size="52" font-weight="750">Jahir Hossain</text>
-    <text x="182" y="184" fill="#8b949e" font-size="20" font-weight="450">I build practical, secure, and maintainable web applications.</text>
+    <text x="68" y="78" fill="#58a6ff" font-size="14" font-weight="700" letter-spacing="2.2">MERN STACK DEVELOPER</text>
+    <text x="64" y="148" fill="#f0f6fc" font-size="54" font-weight="750">Jahir Hossain</text>
+    <text x="68" y="188" fill="#8b949e" font-size="20">I build practical, secure, and maintainable web applications.</text>
   </g>
 
-  <g transform="translate(66 221)" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">
-    <g>
-      <circle cx="6" cy="6" r="6" fill="#58a6ff" />
-      <text x="22" y="11" fill="#c9d1d9">React</text>
-    </g>
-    <g transform="translate(102)">
-      <circle cx="6" cy="6" r="6" fill="#3fb950" />
-      <text x="22" y="11" fill="#c9d1d9">Node.js</text>
-    </g>
-    <g transform="translate(228)">
-      <circle cx="6" cy="6" r="6" fill="#8b949e" />
-      <text x="22" y="11" fill="#c9d1d9">Express</text>
-    </g>
-    <g transform="translate(348)">
-      <circle cx="6" cy="6" r="6" fill="#4d908e" />
-      <text x="22" y="11" fill="#c9d1d9">MongoDB</text>
-    </g>
-    <g transform="translate(478)">
-      <circle cx="6" cy="6" r="6" fill="#d29922" />
-      <text x="22" y="11" fill="#c9d1d9">REST APIs</text>
-    </g>
-    <g transform="translate(606)">
-      <circle cx="6" cy="6" r="6" fill="#a371f7" />
-      <text x="22" y="11" fill="#c9d1d9">Authentication</text>
-    </g>
+  <g transform="translate(68 225)" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">
+    <text x="0" y="10" fill="#c9d1d9">React</text>
+    <circle cx="62" cy="5" r="2.5" fill="#484f58" />
+    <text x="78" y="10" fill="#c9d1d9">Node.js</text>
+    <circle cx="163" cy="5" r="2.5" fill="#484f58" />
+    <text x="179" y="10" fill="#c9d1d9">Express</text>
+    <circle cx="257" cy="5" r="2.5" fill="#484f58" />
+    <text x="273" y="10" fill="#c9d1d9">MongoDB</text>
+    <circle cx="357" cy="5" r="2.5" fill="#484f58" />
+    <text x="373" y="10" fill="#c9d1d9">REST APIs</text>
+    <circle cx="463" cy="5" r="2.5" fill="#484f58" />
+    <text x="479" y="10" fill="#c9d1d9">Authentication</text>
   </g>
 
-  <g transform="translate(922 64)" font-family="Inter, ui-sans-serif, system-ui, sans-serif">
-    <text x="212" y="0" fill="#6e7681" font-size="11" font-weight="700" letter-spacing="1.7" text-anchor="end">CURRENT FOCUS</text>
-    <text x="212" y="45" fill="#f0f6fc" font-size="22" font-weight="700" text-anchor="end">Full-stack MERN</text>
-    <text x="212" y="77" fill="#8b949e" font-size="15" text-anchor="end">Reliable APIs &amp; clean interfaces</text>
-    <text x="212" y="108" fill="#8b949e" font-size="15" text-anchor="end">Testing, deployment &amp; continuous learning</text>
-    <line x1="92" y1="136" x2="212" y2="136" stroke="#30363d" stroke-width="1.5" />
-    <text x="212" y="168" fill="#8b949e" font-size="13" text-anchor="end">B.Tech IT Student</text>
+  <g transform="translate(930 66)" font-family="Inter, ui-sans-serif, system-ui, sans-serif" text-anchor="end">
+    <text x="202" y="0" fill="#6e7681" font-size="11" font-weight="700" letter-spacing="1.7">CURRENT FOCUS</text>
+    <text x="202" y="43" fill="#f0f6fc" font-size="21" font-weight="700">Full-stack MERN</text>
+    <text x="202" y="76" fill="#8b949e" font-size="14">Reliable APIs and clean interfaces</text>
+    <text x="202" y="104" fill="#8b949e" font-size="14">Testing, deployment and learning</text>
+    <line x1="92" y1="132" x2="202" y2="132" stroke="#30363d" stroke-width="1.5" />
+    <text x="202" y="164" fill="#8b949e" font-size="13">B.Tech IT Student</text>
   </g>
 </svg>
