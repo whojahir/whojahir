@@ -42,13 +42,12 @@ jobs:
           config_timezone: Asia/Kolkata
 
       - name: Generate language statistics
-        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
         with:
+          card: top-langs
+          options: username=whojahir&layout=compact&hide_border=true
+          path: profile/languages.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-          user: whojahir
-          filename: profile/languages.svg
-          base: languages
-          config_timezone: Asia/Kolkata
 
       - name: Commit updated metrics
         run: |
