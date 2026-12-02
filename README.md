@@ -1,13 +1,13 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:8B5CF6&height=230&section=header&text=Jahir%20Hossain&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=MERN%20Stack%20Developer%20%E2%80%A2%20B.Tech%20IT%20Student&descSize=20&descAlignY=60&animation=twinkling" width="100%" alt="Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:8B5CF6&height=230&section=header&text=Jahir%20Hossain&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=MERN%20Stack%20Developer%20%E2%80%A2%20B.Tech%20IT%20Student&descSize=20&descAlignY=60&animation=twinkling" width="100%" alt="Jahir Hossain — MERN Stack Developer"/>
 
 <img height="170" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Coding animation"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=9F7AEA&center=true&vCenter=true&width=700&lines=Building+Modern+Web+Applications;MERN+Stack+Developer;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Learning+%7C+Building+%7C+Improving" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=9F7AEA&center=true&vCenter=true&width=700&lines=Building+Modern+Web+Applications;MERN+Stack+Developer;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Learning+%7C+Building+%7C+Improving" alt="Jahir Hossain — MERN Stack Developer"/>
 
 <br/>
 
@@ -24,28 +24,34 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366F1,100:8B5CF6&height=2" width="100%" alt=""/>
 
 <!-- ===================== ABOUT ===================== -->
-<h2 align="center">🚀 About Me</h2>
+<h2 align="center">🚀 Professional Profile</h2>
 
 <table align="center">
 <tr>
 <td valign="top">
 
-* 💻 I'm a **B.Tech IT student** and **MERN Stack Developer**
-* 🚀 Currently building a full-stack application with the **MERN Stack**
-* 🌱 Strengthening my skills in **React, Node.js, Express.js, and MongoDB**
-* 🔐 Focused on **authentication, REST APIs, and backend development**
-* 🧪 Building and testing projects with **Postman and API testing**
-* 🌐 Learning how to **deploy and maintain full-stack applications**
-* 📫 Email: **[jahirhossain5851843@gmail.com](mailto:jahirhossain5851843@gmail.com)**
+I'm a **B.Tech IT student and MERN Stack Developer** focused on building
+practical, responsive web applications from frontend to backend.
+
+My primary stack is **React, Node.js, Express.js, and MongoDB**. I am
+continuously strengthening my understanding of:
+
+- 🔐 Authentication, authorization, and backend development
+- 📡 REST API design and frontend–backend integration
+- 🗃️ MongoDB data modeling and application structure
+- 🧪 API testing with Postman
+- 🚀 Deployment and maintenance of full-stack applications
+
+📫 **Email:** [jahirhossain5851843@gmail.com](mailto:jahirhossain5851843@gmail.com)
 
 </td>
-<td align="center" valign="middle">
+<td align="center" valign="middle" width="270">
 
 <img height="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation"/><br/><br/>
-<img src="https://img.shields.io/badge/ROLE-Full--Stack%20Developer-6366F1?style=for-the-badge" alt="Role"/><br/><br/>
-<img src="https://img.shields.io/badge/EDUCATION-B.Tech%20IT-8B5CF6?style=for-the-badge" alt="Education"/><br/><br/>
-<img src="https://img.shields.io/badge/STACK-MERN-47A248?style=for-the-badge" alt="Stack"/><br/><br/>
-<img src="https://img.shields.io/badge/STATUS-Building-F59E0B?style=for-the-badge" alt="Status"/>
+<img src="https://img.shields.io/badge/ROLE-MERN%20Stack%20Developer-6366F1?style=for-the-badge" alt="MERN Stack Developer"/><br/><br/>
+<img src="https://img.shields.io/badge/EDUCATION-B.Tech%20IT-8B5CF6?style=for-the-badge" alt="B.Tech IT"/><br/><br/>
+<img src="https://img.shields.io/badge/STACK-MERN-47A248?style=for-the-badge" alt="MERN Stack"/><br/><br/>
+<img src="https://img.shields.io/badge/STATUS-Building-F59E0B?style=for-the-badge" alt="Currently Building"/>
 
 </td>
 </tr>
@@ -54,13 +60,18 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,100:6366F1&height=2" width="100%" alt=""/>
 
 <!-- ===================== CURRENT WORK ===================== -->
-<h2 align="center">🧑‍💻 What I'm Currently Building</h2>
+<h2 align="center">🧑‍💻 Current Focus</h2>
 
-<h3 align="center">🚀 Full-Stack Development with MERN</h3>
+<div align="center">
 
-<p align="center">I'm currently building a <b>full-stack MERN application</b> while strengthening my skills across frontend development, backend engineering, and database design.</p>
+### 🚀 Building a Full-Stack MERN Application
 
-<h3 align="center">My Development Stack</h3>
+I'm currently working on a full-stack project using the MERN stack while
+building practical experience across the complete application lifecycle.
+
+</div>
+
+<h3 align="center">Development Flow</h3>
 
 <div align="center">
 
@@ -100,32 +111,93 @@ Backend
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366F1,100:8B5CF6&height=2" width="100%" alt=""/>
 
 <!-- ===================== TECH STACK ===================== -->
-<h2 align="center">🛠️ Tech Stack</h2>
+<h2 align="center">🛠️ Technical Toolkit</h2>
 
-<div align="center">
+<table align="center">
+<tr>
+<td align="center" valign="top">
 
-| Category | Technologies |
-| :---: | :---: |
-| **💻 Programming Languages** | <img src="https://skillicons.dev/icons?i=html,css,js,python,c,java" alt="Programming Languages"/> |
-| **⚛️ Frontend Development** | <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite" alt="Frontend Technologies"/> |
-| **🟢 Backend Development** | <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Technologies"/> |
-| **🍃 Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,oracle" alt="Databases"/> |
-| **🔧 Tools & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman" alt="Development Tools"/> |
+### 💻 Programming Languages
 
-</div>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,c,java" alt="HTML, CSS, JavaScript, Python, C, and Java"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,100:6366F1&height=2" width="100%" alt=""/>
+</td>
+<td align="center" valign="top">
+
+### ⚛️ Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite" alt="HTML, CSS, JavaScript, React, Tailwind CSS, and Vite"/>
+
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+
+### 🟢 Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express.js"/>
+
+</td>
+<td align="center" valign="top">
+
+### 🍃 Databases
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,oracle" alt="MongoDB, MySQL, and Oracle"/>
+
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" colspan="2">
+
+### 🔧 Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman" alt="Git, GitHub, Visual Studio Code, Linux, and Postman"/>
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366F1,100:8B5CF6&height=2" width="100%" alt=""/>
 
 <!-- ===================== PROJECTS ===================== -->
 <h2 align="center">🔥 Featured Projects</h2>
 
 <div align="center">
 
-<a href="https://github.com/whojahir/Digital-Clock"><img src="https://img.shields.io/badge/⏰%20Digital%20Clock-6366F1?style=for-the-badge&logo=javascript&logoColor=white" alt="Digital Clock"/></a>
-&nbsp;
-<a href="https://github.com/whojahir/Calculator"><img src="https://img.shields.io/badge/🧮%20Calculator-F59E0B?style=for-the-badge&logo=javascript&logoColor=white" alt="Calculator"/></a>
-&nbsp;
-<a href="https://github.com/whojahir?tab=repositories"><img src="https://img.shields.io/badge/📂%20All%20Repositories-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="All Repositories"/></a>
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+
+### ⏰ Digital Clock
+
+A real-time digital clock displaying hours, minutes, seconds, and AM/PM.
+
+[View Repository](https://github.com/whojahir/Digital-Clock)
+
+</td>
+<td align="center" valign="top" width="33%">
+
+### 🧮 Calculator
+
+An interactive calculator focused on core JavaScript logic, DOM manipulation,
+and event handling.
+
+[View Repository](https://github.com/whojahir/Calculator) ·
+[Live App](https://calculator-blush-zeta.vercel.app)
+
+</td>
+<td align="center" valign="top" width="33%">
+
+### 📂 All Repositories
+
+Explore the complete collection of web applications, experiments, and
+learning projects.
+
+[Browse Repositories](https://github.com/whojahir?tab=repositories)
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -138,15 +210,15 @@ Backend
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/React.js-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-<img src="https://img.shields.io/badge/%E2%9E%9C-0d1117?style=for-the-badge" alt="arrow"/>
-<img src="https://img.shields.io/badge/Express.js-REST%20API-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
-<img src="https://img.shields.io/badge/%E2%9E%9C-0d1117?style=for-the-badge" alt="arrow"/>
-<img src="https://img.shields.io/badge/Node.js-Runtime-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node"/>
-<img src="https://img.shields.io/badge/%E2%9E%9C-0d1117?style=for-the-badge" alt="arrow"/>
-<img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/React.js-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React.js frontend"/>
+<img src="https://img.shields.io/badge/%E2%9E%9C-0d1117?style=for-the-badge" alt="Arrow"/>
+<img src="https://img.shields.io/badge/Express.js-REST%20API-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js REST API"/>
+<img src="https://img.shields.io/badge/%E2%9E%9C-0d1117?style=for-the-badge" alt="Arrow"/>
+<img src="https://img.shields.io/badge/Node.js-Runtime-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js runtime"/>
+<img src="https://img.shields.io/badge/%E2%9E%9C-0d1117?style=for-the-badge" alt="Arrow"/>
+<img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB database"/>
 
-<br/>
+<br/><br/>
 
 ```text
                     ┌─────────────────┐
@@ -176,42 +248,47 @@ Backend
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,100:6366F1&height=2" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366F1,100:8B5CF6&height=2" width="100%" alt=""/>
 
 <!-- ===================== GITHUB ANALYTICS ===================== -->
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">📊 GitHub Analytics</h2>
 
-<div align="center">
+<table align="center">
+<tr>
+<td align="center" valign="top" width="50%">
 
-<img src="./profile/stats.svg" alt="Jahir's GitHub Stats"/>
+### 📈 GitHub Stats
 
-</div>
+<img src="./profile/stats.svg" alt="Jahir's GitHub Stats" width="100%"/>
 
-<h2 align="center">📈 GitHub Contribution Activity</h2>
+</td>
+<td align="center" valign="top" width="50%">
 
-<div align="center">
+### 📅 Contribution Activity
 
-<img src="./profile/activity.svg" alt="Jahir's GitHub Activity"/>
+<img src="./profile/activity.svg" alt="Jahir's GitHub Activity" width="82%"/>
 
-</div>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
 
-<h2 align="center">🔥 GitHub Streak</h2>
+### 🔥 GitHub Streak
 
-<div align="center">
+<img src="https://streak-stats.demolab.com?user=whojahir&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%"/>
 
-<img src="https://streak-stats.demolab.com?user=whojahir&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</td>
+<td align="center" valign="top" width="50%">
 
-</div>
+### 💻 Most Used Languages
 
-<h2 align="center">💻 Most Used Languages</h2>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=whojahir&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="100%"/>
 
-<div align="center">
+</td>
+</tr>
+</table>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=whojahir&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
-</div>
-
-<h2 align="center">🏆 GitHub Trophies</h2>
+<h3 align="center">🏆 GitHub Trophies</h3>
 
 <div align="center">
 
@@ -222,47 +299,51 @@ Backend
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366F1,100:8B5CF6&height=2" width="100%" alt=""/>
 
 <!-- ===================== LEARNING ===================== -->
-<h2 align="center">📚 Currently Learning</h2>
+<h2 align="center">📚 Learning Path</h2>
 
 <div align="center">
 
-|     Technology    | Current Focus                        |
-| :---------------: | :----------------------------------- |
-|    ⚛️ React.js    | Components, Hooks & State Management |
-|     🟢 Node.js    | Backend Development                  |
-|   🚂 Express.js   | REST API Development                 |
-|     🍃 MongoDB    | Database & Data Modeling             |
-| 🔐 Authentication | JWT & Authorization                  |
-|    📡 REST API    | Frontend–Backend Communication       |
-|     🧪 Postman    | API Testing                          |
-|  📦 Git & GitHub  | Version Control & Collaboration      |
-|   🚀 Deployment   | Full-Stack Applications              |
+| Technology | Current Focus |
+| :---: | :---: |
+| ⚛️ React.js | Components, Hooks & State Management |
+| 🟢 Node.js | Backend Development |
+| 🚂 Express.js | REST API Development |
+| 🍃 MongoDB | Database & Data Modeling |
+| 🔐 Authentication | JWT & Authorization |
+| 📡 REST API | Frontend–Backend Communication |
+| 🧪 Postman | API Testing |
+| 📦 Git & GitHub | Version Control & Collaboration |
+| 🚀 Deployment | Full-Stack Applications |
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,100:6366F1&height=2" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366F1,100:8B5CF6&height=2" width="100%" alt=""/>
 
 <!-- ===================== GOALS ===================== -->
-<h2 align="center">🎯 My Goals</h2>
+<h2 align="center">🎯 Development Goals</h2>
 
 <table align="center">
 <tr>
-<td valign="top">
+<td valign="top" width="50%">
 
-* [ ] Become a confident **MERN Stack Developer**
-* [ ] Complete my current **full-stack project**
-* [ ] Build more real-world applications
-* [ ] Improve backend development skills
-* [ ] Learn advanced React
+### Technical Growth
+
+- [ ] Become a confident **MERN Stack Developer**
+- [ ] Complete my current **full-stack project**
+- [ ] Build more real-world applications
+- [ ] Improve backend development skills
+- [ ] Learn advanced React
 
 </td>
-<td valign="top">
+<td valign="top" width="50%">
 
-* [ ] Build secure authentication systems
-* [ ] Improve database design
-* [ ] Deploy production-ready applications
-* [ ] Contribute to open-source projects
-* [ ] Build projects that solve real problems
+### Professional Development
+
+- [ ] Build secure authentication systems
+- [ ] Improve database design
+- [ ] Deploy production-ready applications
+- [ ] Contribute to open-source projects
+- [ ] Build projects that solve real problems
 
 </td>
 </tr>
