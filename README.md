@@ -113,13 +113,19 @@ More experiments and learning projects are available in my
 ## Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jahir-hossain-62287223a"><strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://twitter.com/wh0jahir"><strong>X</strong></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://www.instagram.com/whojahir"><strong>Instagram</strong></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://www.hackerrank.com/whojahir"><strong>HackerRank</strong></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="mailto:jahirhossain5851843@gmail.com"><strong>Email</strong></a>
+  <a href="https://www.linkedin.com/in/jahir-hossain-62287223a">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="32" />
+  </a>
+  <a href="https://twitter.com/wh0jahir">
+    <img src="https://img.shields.io/badge/X-111827?style=flat-square&logo=x&logoColor=white" alt="X (formerly Twitter)" height="32" />
+  </a>
+  <a href="https://www.instagram.com/whojahir">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" height="32" />
+  </a>
+  <a href="https://www.hackerrank.com/whojahir">
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank" height="32" />
+  </a>
+  <a href="mailto:jahirhossain5851843@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" height="32" />
+  </a>
 </p>
