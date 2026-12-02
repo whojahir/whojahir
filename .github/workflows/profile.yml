@@ -1,50 +1,57 @@
-name: Generate Profile
+name: Update Profile Metrics
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 1 * * *"
+    - cron: "17 1 * * *"
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: true
+
 jobs:
-  build:
+  update:
+    name: Update generated metrics
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           fetch-depth: 0
 
-      - name: Generate GitHub Stats
-        uses: stats-organization/github-readme-stats-action@v2
+      - name: Generate GitHub statistics
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
         with:
           card: stats
-          options: username=whojahir&show_icons=true
+          options: username=whojahir&show_icons=true&hide_border=true&include_all_commits=true
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Generate Activity and Achievements
-        uses: lowlighter/metrics@latest
+      - name: Generate GitHub activity
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           user: whojahir
           filename: profile/activity.svg
-          base: header, activity, community, repositories
+          base: activity,community,repositories
           plugin_achievements: no
           plugin_achievements_display: compact
+          config_timezone: Asia/Kolkata
 
-      - name: Commit generated profile files
+      - name: Commit updated metrics
         run: |
+          if git diff --quiet -- profile/stats.svg profile/activity.svg; then
+            echo "Generated metrics are already up to date."
+            exit 0
+          fi
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add profile/*.svg
-
-          git commit -m "Update profile stats" || exit 0
-
+          git add profile/stats.svg profile/activity.svg
+          git commit -m "chore(profile): refresh GitHub metrics"
           git pull --rebase origin main
-
           git push origin main
