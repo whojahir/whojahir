@@ -76,39 +76,43 @@ More experiments and learning projects are available in my
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-## Contribution Highlights
+## GitHub Insights
 
-<p align="center">
-  <img src="./profile/stats.svg" alt="Jahir Hossain's GitHub statistics" width="49%" />
-  <img src="./profile/streak.svg" alt="Jahir Hossain's current and longest contribution streak" width="49%" />
-</p>
-<p align="center">
-  <img src="./profile/activity.svg" alt="Jahir Hossain's GitHub contribution activity" width="41%" />
-  <img src="./profile/languages.svg" alt="Jahir Hossain's most used GitHub languages" width="42%" />
-</p>
+<table align="center">
+  <tr>
+    <th>GitHub Statistics</th>
+    <th>Contribution Streak</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./profile/stats.svg" alt="Jahir Hossain's GitHub statistics" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="./profile/streak.svg" alt="Jahir Hossain's current and longest contribution streak" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2">Most Used Languages</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="./profile/languages.svg" alt="Jahir Hossain's most used GitHub languages" width="360" />
+    </td>
+  </tr>
+</table>
 
 ### Contribution Snake
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile/snake.svg" />
-    <img src="./profile/snake.svg" alt="Jahir Hossain's animated contribution graph" width="82%" />
-  </picture>
-</p>
-
-## Learning Path
-
-| Area | Current Focus |
-|---|---|
-| React | Components, hooks, and state management |
-| Node.js | Backend runtime and application structure |
-| Express.js | REST API design and middleware |
-| MongoDB | Data modeling and persistence |
-| Authentication | JWT and role-based authorization |
-| API Testing | Request design, validation, and debugging |
-| Git & GitHub | Version control and collaborative development |
-| Deployment | Building and maintaining deployed applications |
+<table align="center">
+  <tr>
+    <th>Animated Contribution Graph</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./profile/snake.gif" alt="Jahir Hossain's animated contribution graph" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ## Connect
 
