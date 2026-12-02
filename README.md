@@ -57,28 +57,35 @@ More experiments and learning projects are available in my
 
 ## Technology
 
-<table>
-  <thead>
-    <tr>
-      <th>Frontend</th>
-      <th>Backend & Data</th>
-      <th>Tools & Platforms</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">
-        <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,vite" alt="React, JavaScript, HTML, CSS, Tailwind CSS, and Vite" />
-      </td>
-      <td valign="top">
-        <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postman" alt="Node.js, Express, MongoDB, and Postman" />
-      </td>
-      <td valign="top">
-        <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Git, GitHub, Visual Studio Code, and Linux" />
-      </td>
-    </tr>
-  </tbody>
-</table>
+### Frontend
+
+<p align="center">
+  <a href="https://react.dev"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" height="30" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" height="30" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" height="30" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" height="30" /></a>
+  <a href="https://tailwindcss.com"><img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" height="30" /></a>
+  <a href="https://vite.dev"><img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" height="30" /></a>
+</p>
+
+### Backend & Data
+
+<p align="center">
+  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" height="30" /></a>
+  <a href="https://expressjs.com"><img src="https://img.shields.io/badge/Express-111827?style=flat-square&logo=express&logoColor=white" alt="Express" height="30" /></a>
+  <a href="https://www.mongodb.com"><img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" height="30" /></a>
+  <a href="https://jwt.io"><img src="https://img.shields.io/badge/JWT-111827?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" height="30" /></a>
+  <a href="https://www.postman.com"><img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" height="30" /></a>
+</p>
+
+### Tools & Platforms
+
+<p align="center">
+  <a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" height="30" /></a>
+  <a href="https://github.com"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" height="30" /></a>
+  <a href="https://code.visualstudio.com"><img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" height="30" /></a>
+  <a href="https://www.kernel.org"><img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" height="30" /></a>
+</p>
 
 ## GitHub Activity
 
