@@ -95,17 +95,15 @@ More experiments and learning projects are available in my
   <img src="./profile/languages.svg" alt="Jahir Hossain's most used GitHub languages" width="360" />
 </p>
 
-<details>
-  <summary>Contribution Snake</summary>
+### Contribution Snake
 
-  <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./profile/snake.svg" />
-      <img src="./profile/snake.svg" alt="Jahir Hossain's animated contribution graph" width="100%" />
-    </picture>
-  </p>
-</details>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/snake.svg" />
+    <img src="./profile/snake.svg" alt="Jahir Hossain's animated contribution graph" width="100%" />
+  </picture>
+</p>
 
 ## Connect
 
