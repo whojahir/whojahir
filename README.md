@@ -109,7 +109,7 @@ More experiments and learning projects are available in my
   </tr>
   <tr>
     <td align="center">
-      <img src="./profile/snake.gif" alt="Jahir Hossain's animated contribution graph" width="100%" />
+      <img src="./profile/snake.svg" alt="Jahir Hossain's animated contribution graph" width="100%" />
     </td>
   </tr>
 </table>
