@@ -1,70 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
   <title id="title">Jahir Hossain — MERN Stack Developer</title>
-  <desc id="description">Professional profile header for Jahir Hossain, a MERN Stack Developer focused on practical, secure, and maintainable web applications.</desc>
+  <desc id="description">Professional identity card for Jahir Hossain, a MERN Stack Developer building practical, secure, and maintainable web applications.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f172a" />
-      <stop offset="100%" stop-color="#111827" />
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f8fafc" />
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#60a5fa" />
-      <stop offset="100%" stop-color="#a78bfa" />
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#4f46e5" />
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#94a3b8" stroke-opacity="0.055" />
-    </pattern>
-    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#020617" flood-opacity="0.38" />
+    <filter id="shadow" x="-10%" y="-20%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.12" />
     </filter>
   </defs>
 
-  <rect width="1200" height="300" rx="22" fill="url(#background)" />
-  <rect width="1200" height="300" rx="22" fill="url(#grid)" />
-  <rect x="0" y="0" width="1200" height="5" rx="2.5" fill="url(#accent)" />
+  <rect x="12" y="12" width="1176" height="296" rx="24" fill="url(#paper)" filter="url(#shadow)" />
+  <rect x="12" y="12" width="1176" height="296" rx="24" fill="none" stroke="#e2e8f0" stroke-width="2" />
 
-  <g transform="translate(70 61)">
-    <rect width="96" height="96" rx="22" fill="#172033" stroke="#334155" />
-    <text x="48" y="61" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="35" font-weight="800" text-anchor="middle">JH</text>
-    <circle cx="77" cy="20" r="8" fill="#22c55e" stroke="#0f172a" stroke-width="4" />
+  <rect x="12" y="12" width="12" height="296" rx="6" fill="url(#blue)" />
+
+  <g transform="translate(66 74)">
+    <rect width="112" height="112" rx="26" fill="url(#blue)" />
+    <text x="56" y="72" fill="#ffffff" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="40" font-weight="800" text-anchor="middle">JH</text>
+    <circle cx="89" cy="23" r="10" fill="#22c55e" stroke="#ffffff" stroke-width="5" />
   </g>
 
   <g font-family="Inter, ui-sans-serif, system-ui, sans-serif">
-    <text x="202" y="78" fill="#60a5fa" font-size="14" font-weight="700" letter-spacing="2.6">FULL-STACK DEVELOPER</text>
-    <text x="198" y="142" fill="#f8fafc" font-size="54" font-weight="800">Jahir Hossain</text>
-    <text x="202" y="181" fill="#cbd5e1" font-size="21" font-weight="500">I build practical, secure, and maintainable web applications.</text>
+    <text x="220" y="91" fill="#2563eb" font-size="14" font-weight="750" letter-spacing="2.5">MERN STACK DEVELOPER</text>
+    <text x="216" y="157" fill="#0f172a" font-size="56" font-weight="800">Jahir Hossain</text>
+    <text x="220" y="199" fill="#475569" font-size="22" font-weight="500">Practical, secure, and maintainable web applications.</text>
   </g>
 
-  <g transform="translate(70 208)" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="650">
-    <g>
-      <rect width="154" height="42" rx="10" fill="#172033" stroke="#334155" />
-      <circle cx="21" cy="21" r="5" fill="#61dafb" />
-      <text x="37" y="27" fill="#e2e8f0">React Frontend</text>
+  <g transform="translate(220 226)" font-family="Inter, ui-sans-serif, system-ui, sans-serif">
+    <rect width="142" height="42" rx="21" fill="#eff6ff" />
+    <circle cx="20" cy="21" r="5" fill="#2563eb" />
+    <text x="34" y="27" fill="#1e3a8a" font-size="14" font-weight="650">React</text>
+
+    <g transform="translate(154)">
+      <rect width="148" height="42" rx="21" fill="#ecfdf5" />
+      <circle cx="20" cy="21" r="5" fill="#16a34a" />
+      <text x="34" y="27" fill="#14532d" font-size="14" font-weight="650">Node.js</text>
     </g>
-    <g transform="translate(168)">
-      <rect width="172" height="42" rx="10" fill="#172033" stroke="#334155" />
-      <circle cx="21" cy="21" r="5" fill="#5fa04e" />
-      <text x="37" y="27" fill="#e2e8f0">Node &amp; Express</text>
+
+    <g transform="translate(314)">
+      <rect width="158" height="42" rx="21" fill="#f5f3ff" />
+      <circle cx="20" cy="21" r="5" fill="#7c3aed" />
+      <text x="34" y="27" fill="#4c1d95" font-size="14" font-weight="650">Express</text>
     </g>
-    <g transform="translate(354)">
-      <rect width="166" height="42" rx="10" fill="#172033" stroke="#334155" />
-      <circle cx="21" cy="21" r="5" fill="#47a248" />
-      <text x="37" y="27" fill="#e2e8f0">MongoDB</text>
-    </g>
-    <g transform="translate(534)">
-      <rect width="196" height="42" rx="10" fill="#172033" stroke="#334155" />
-      <circle cx="21" cy="21" r="5" fill="#a78bfa" />
-      <text x="37" y="27" fill="#e2e8f0">Secure APIs &amp; Auth</text>
+
+    <g transform="translate(484)">
+      <rect width="160" height="42" rx="21" fill="#fefce8" />
+      <circle cx="20" cy="21" r="5" fill="#ca8a04" />
+      <text x="34" y="27" fill="#713f12" font-size="14" font-weight="650">MongoDB</text>
     </g>
   </g>
 
-  <g transform="translate(892 57)">
-    <rect width="238" height="186" rx="18" fill="#111c31" stroke="#334155" />
-    <text x="24" y="38" fill="#64748b" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.7">DEVELOPER FOCUS</text>
-    <circle cx="27" cy="70" r="5" fill="#60a5fa" />
-    <text x="43" y="75" fill="#e2e8f0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15">Full-stack MERN</text>
-    <circle cx="27" cy="104" r="5" fill="#a78bfa" />
-    <text x="43" y="109" fill="#e2e8f0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15">API architecture</text>
-    <circle cx="27" cy="138" r="5" fill="#22c55e" />
-    <text x="43" y="143" fill="#e2e8f0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15">Testing &amp; deployment</text>
+  <g transform="translate(914 60)">
+    <rect width="222" height="200" rx="18" fill="#f8fafc" stroke="#e2e8f0" />
+    <text x="24" y="38" fill="#64748b" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="750" letter-spacing="1.7">BUILT WITH</text>
+    <text x="24" y="75" fill="#0f172a" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="750">Modern JavaScript</text>
+    <text x="24" y="103" fill="#475569" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14">REST APIs &amp; authentication</text>
+    <text x="24" y="131" fill="#475569" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14">Responsive product interfaces</text>
+    <text x="24" y="159" fill="#475569" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14">Testing &amp; deployment</text>
+    <rect x="24" y="176" width="174" height="2" rx="1" fill="url(#blue)" />
   </g>
 </svg>
