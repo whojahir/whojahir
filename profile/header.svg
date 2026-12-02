@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
   <title id="title">Jahir Hossain — MERN Stack Developer</title>
   <desc id="description">Professional profile header for Jahir Hossain, a MERN Stack Developer focused on practical, secure, and maintainable web applications.</desc>
   <defs>
@@ -18,23 +18,23 @@
     </filter>
   </defs>
 
-  <rect width="1200" height="320" rx="22" fill="url(#background)" />
-  <rect width="1200" height="320" rx="22" fill="url(#grid)" />
+  <rect width="1200" height="300" rx="22" fill="url(#background)" />
+  <rect width="1200" height="300" rx="22" fill="url(#grid)" />
   <rect x="0" y="0" width="1200" height="5" rx="2.5" fill="url(#accent)" />
 
-  <g transform="translate(66 66)" filter="url(#shadow)">
-    <rect width="104" height="104" rx="24" fill="#172033" stroke="#334155" />
-    <text x="52" y="66" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="38" font-weight="800" text-anchor="middle">JH</text>
-    <circle cx="82" cy="22" r="9" fill="#22c55e" stroke="#0f172a" stroke-width="4" />
+  <g transform="translate(70 61)">
+    <rect width="96" height="96" rx="22" fill="#172033" stroke="#334155" />
+    <text x="48" y="61" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="35" font-weight="800" text-anchor="middle">JH</text>
+    <circle cx="77" cy="20" r="8" fill="#22c55e" stroke="#0f172a" stroke-width="4" />
   </g>
 
   <g font-family="Inter, ui-sans-serif, system-ui, sans-serif">
-    <text x="206" y="86" fill="#60a5fa" font-size="14" font-weight="700" letter-spacing="2.6">MERN STACK DEVELOPER</text>
-    <text x="202" y="151" fill="#f8fafc" font-size="52" font-weight="800">Jahir Hossain</text>
-    <text x="206" y="193" fill="#cbd5e1" font-size="22" font-weight="500">I build practical, secure, and maintainable web applications.</text>
+    <text x="202" y="78" fill="#60a5fa" font-size="14" font-weight="700" letter-spacing="2.6">FULL-STACK DEVELOPER</text>
+    <text x="198" y="142" fill="#f8fafc" font-size="54" font-weight="800">Jahir Hossain</text>
+    <text x="202" y="181" fill="#cbd5e1" font-size="21" font-weight="500">I build practical, secure, and maintainable web applications.</text>
   </g>
 
-  <g transform="translate(66 222)" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="650">
+  <g transform="translate(70 208)" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="650">
     <g>
       <rect width="154" height="42" rx="10" fill="#172033" stroke="#334155" />
       <circle cx="21" cy="21" r="5" fill="#61dafb" />
@@ -57,9 +57,9 @@
     </g>
   </g>
 
-  <g transform="translate(920 68)" filter="url(#shadow)">
-    <rect width="220" height="184" rx="18" fill="#111c31" stroke="#334155" />
-    <text x="24" y="38" fill="#64748b" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.7">CURRENT FOCUS</text>
+  <g transform="translate(892 57)">
+    <rect width="238" height="186" rx="18" fill="#111c31" stroke="#334155" />
+    <text x="24" y="38" fill="#64748b" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.7">DEVELOPER FOCUS</text>
     <circle cx="27" cy="70" r="5" fill="#60a5fa" />
     <text x="43" y="75" fill="#e2e8f0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15">Full-stack MERN</text>
     <circle cx="27" cy="104" r="5" fill="#a78bfa" />
