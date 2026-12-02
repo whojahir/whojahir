@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Jahir Hossain — MERN Stack Developer</title>
+  <desc id="description">Professional profile header for Jahir Hossain, a MERN Stack Developer focused on practical, secure, and maintainable web applications.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#94a3b8" stroke-opacity="0.055" />
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#020617" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="22" fill="url(#background)" />
+  <rect width="1200" height="320" rx="22" fill="url(#grid)" />
+  <rect x="0" y="0" width="1200" height="5" rx="2.5" fill="url(#accent)" />
+
+  <g transform="translate(66 66)" filter="url(#shadow)">
+    <rect width="104" height="104" rx="24" fill="#172033" stroke="#334155" />
+    <text x="52" y="66" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="38" font-weight="800" text-anchor="middle">JH</text>
+    <circle cx="82" cy="22" r="9" fill="#22c55e" stroke="#0f172a" stroke-width="4" />
+  </g>
+
+  <g font-family="Inter, ui-sans-serif, system-ui, sans-serif">
+    <text x="206" y="86" fill="#60a5fa" font-size="14" font-weight="700" letter-spacing="2.6">MERN STACK DEVELOPER</text>
+    <text x="202" y="151" fill="#f8fafc" font-size="52" font-weight="800">Jahir Hossain</text>
+    <text x="206" y="193" fill="#cbd5e1" font-size="22" font-weight="500">I build practical, secure, and maintainable web applications.</text>
+  </g>
+
+  <g transform="translate(66 222)" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="650">
+    <g>
+      <rect width="154" height="42" rx="10" fill="#172033" stroke="#334155" />
+      <circle cx="21" cy="21" r="5" fill="#61dafb" />
+      <text x="37" y="27" fill="#e2e8f0">React Frontend</text>
+    </g>
+    <g transform="translate(168)">
+      <rect width="172" height="42" rx="10" fill="#172033" stroke="#334155" />
+      <circle cx="21" cy="21" r="5" fill="#5fa04e" />
+      <text x="37" y="27" fill="#e2e8f0">Node &amp; Express</text>
+    </g>
+    <g transform="translate(354)">
+      <rect width="166" height="42" rx="10" fill="#172033" stroke="#334155" />
+      <circle cx="21" cy="21" r="5" fill="#47a248" />
+      <text x="37" y="27" fill="#e2e8f0">MongoDB</text>
+    </g>
+    <g transform="translate(534)">
+      <rect width="196" height="42" rx="10" fill="#172033" stroke="#334155" />
+      <circle cx="21" cy="21" r="5" fill="#a78bfa" />
+      <text x="37" y="27" fill="#e2e8f0">Secure APIs &amp; Auth</text>
+    </g>
+  </g>
+
+  <g transform="translate(920 68)" filter="url(#shadow)">
+    <rect width="220" height="184" rx="18" fill="#111c31" stroke="#334155" />
+    <text x="24" y="38" fill="#64748b" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.7">CURRENT FOCUS</text>
+    <circle cx="27" cy="70" r="5" fill="#60a5fa" />
+    <text x="43" y="75" fill="#e2e8f0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15">Full-stack MERN</text>
+    <circle cx="27" cy="104" r="5" fill="#a78bfa" />
+    <text x="43" y="109" fill="#e2e8f0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15">API architecture</text>
+    <circle cx="27" cy="138" r="5" fill="#22c55e" />
+    <text x="43" y="143" fill="#e2e8f0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15">Testing &amp; deployment</text>
+  </g>
+</svg>

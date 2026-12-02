@@ -1,9 +1,6 @@
 <div align="center">
 
-# Jahir Hossain
-
-**MERN Stack Developer**
-Building practical, secure, and maintainable web applications.
+<img src="./profile/header.svg" alt="Jahir Hossain — MERN Stack Developer" width="100%" />
 
 <p>
   <a href="https://whojahirgithubio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
