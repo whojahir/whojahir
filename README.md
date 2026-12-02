@@ -76,14 +76,25 @@ More experiments and learning projects are available in my
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-## GitHub Activity
+## Contribution Highlights
 
 <p align="center">
   <img src="./profile/stats.svg" alt="Jahir Hossain's GitHub statistics" width="49%" />
-  <img src="./profile/activity.svg" alt="Jahir Hossain's GitHub contribution activity" width="41%" />
+  <img src="./profile/streak.svg" alt="Jahir Hossain's current and longest contribution streak" width="49%" />
 </p>
 <p align="center">
+  <img src="./profile/activity.svg" alt="Jahir Hossain's GitHub contribution activity" width="41%" />
   <img src="./profile/languages.svg" alt="Jahir Hossain's most used GitHub languages" width="42%" />
+</p>
+
+### Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/snake.svg" />
+    <img src="./profile/snake.svg" alt="Jahir Hossain's animated contribution graph" width="82%" />
+  </picture>
 </p>
 
 ## Learning Path
