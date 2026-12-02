@@ -53,6 +53,7 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
             profile/snake.svg?palette=github-light&color_snake=6366F1&color_dots=EBEDF0,9BE9A8,40C463,30A14E,216E39
+            profile/snake-dark.svg?palette=github-dark&color_snake=A78BFA&color_dots=161B22,0E4429,006D32,26A641,39D353
 
       - name: Normalize contribution snake colors
         run: |
@@ -68,17 +69,29 @@ jobs:
           sed -i \
             's|</desc>|</desc><rect x="-16" y="-32" width="880" height="192" fill="#FFFFFF"/>|' \
             profile/snake.svg
+          sed -i \
+            -e 's/var(--cs)/#A78BFA/g' \
+            -e 's/var(--ce)/#161B22/g' \
+            -e 's/var(--cb)/#30363D/g' \
+            -e 's/var(--c1)/#0E4429/g' \
+            -e 's/var(--c2)/#006D32/g' \
+            -e 's/var(--c3)/#26A641/g' \
+            -e 's/var(--c4)/#39D353/g' \
+            profile/snake-dark.svg
+          sed -i \
+            's|</desc>|</desc><rect x="-16" y="-32" width="880" height="192" fill="#0D1117"/>|' \
+            profile/snake-dark.svg
 
       - name: Commit updated metrics
         run: |
-          if git diff --quiet -- profile/stats.svg profile/streak.svg profile/languages.svg profile/snake.svg; then
+          if git diff --quiet -- profile/stats.svg profile/streak.svg profile/languages.svg profile/snake.svg profile/snake-dark.svg; then
             echo "Generated metrics are already up to date."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/stats.svg profile/streak.svg profile/languages.svg profile/snake.svg
+          git add profile/stats.svg profile/streak.svg profile/languages.svg profile/snake.svg profile/snake-dark.svg
           git commit -m "chore(profile): refresh GitHub metrics"
           git pull --rebase origin main
           git push origin main
