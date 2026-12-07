@@ -27,7 +27,7 @@ I continue to grow through hands-on projects, learning how to turn ideas into
 reliable products while improving the development experience with every release.
 
 <p align="center">
-  <img src="./assets/ascii-portrait.svg" alt="Animated ASCII portrait of Jahir Hossain" width="360" />
+  <img src="./assets/ascii-portrait.svg" alt="Animated ASCII portrait of Jahir Hossain" width="280" decoding="async" />
 </p>
 
 ## Selected Work
@@ -36,24 +36,28 @@ reliable products while improving the development experience with every release.
   <thead>
     <tr>
       <th>Project</th>
-      <th>Focus</th>
+      <th>What it demonstrates</th>
+      <th>Stack</th>
       <th>Links</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>Developer Portfolio</strong></td>
-      <td>Responsive UI, mobile-first design, and production deployment</td>
+      <td>Responsive multi-page portfolio with project, résumé, and contact sections</td>
+      <td>HTML5 · CSS3 · JavaScript</td>
       <td><a href="https://whojahirgithubio.vercel.app">Live site</a> · <a href="https://github.com/whojahir/whojahir.github.io">Source</a></td>
     </tr>
     <tr>
       <td><strong>Calculator</strong></td>
-      <td>JavaScript logic, DOM manipulation, and interactive state handling</td>
+      <td>Interactive calculator with event-driven logic and responsive controls</td>
+      <td>HTML5 · CSS3 · JavaScript</td>
       <td><a href="https://calculator-blush-zeta.vercel.app">Live app</a> · <a href="https://github.com/whojahir/Calculator">Source</a></td>
     </tr>
     <tr>
       <td><strong>To-Do List</strong></td>
-      <td>Task workflows, local persistence, and responsive interface design</td>
+      <td>Task workflows with dynamic DOM updates and browser-based persistence</td>
+      <td>HTML5 · CSS3 · JavaScript</td>
       <td><a href="https://whojahir.github.io/To-Do-List/">Live app</a> · <a href="https://github.com/whojahir/To-Do-List">Source</a></td>
     </tr>
   </tbody>

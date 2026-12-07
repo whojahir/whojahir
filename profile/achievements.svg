@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
-  <title id="title">Jahir Hossain — GitHub Achievements</title>
-  <desc id="desc">Verified GitHub milestones including public repositories, commits, pull requests, stars earned, profile rank, and account age.</desc>
+  <title id="title">Jahir Hossain — GitHub Achievements and Milestones</title>
+  <desc id="desc">Verified GitHub milestones including public repositories, commits, pull requests, stars earned, live projects, and years building in public.</desc>
   <rect width="1200" height="210" rx="14" fill="#0D1117"/>
   <rect x="0.75" y="0.75" width="1198.5" height="208.5" rx="13.25" fill="none" stroke="#30363D"/>
   <g transform="translate(18 28)">
@@ -34,16 +34,16 @@
 </g><g transform="translate(802 28)">
   <rect width="184" height="154" rx="12" fill="#161B22" stroke="#30363D"/>
   <rect width="184" height="3" rx="1.5" fill="#FF7B72"/>
-  <g transform="translate(18 18)"><path d="M23 45V26m0 0 8 8m-8-8-8 8M43 24h8v22h-8z" fill="none" stroke="#FF7B72" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <text x="18" y="82" fill="#8B949E" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" letter-spacing="1.25">GITHUB RANK</text>
-  <text x="18" y="120" fill="#F0F6FC" font-family="Inter,Segoe UI,sans-serif" font-size="30" font-weight="750">C</text>
-  <text x="18" y="140" fill="#6E7681" font-family="Inter,Segoe UI,sans-serif" font-size="10">Current profile rank</text>
+  <g transform="translate(18 18)"><path d="M21 42h10l4-20h10l4 20h10M25 42h30M29 34h22M32 26h16" fill="none" stroke="#FF7B72" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 19h14v7H33z" fill="none" stroke="#FF7B72" stroke-width="2.2"/></g>
+  <text x="18" y="82" fill="#8B949E" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" letter-spacing="1.25">LIVE PROJECTS</text>
+  <text x="18" y="120" fill="#F0F6FC" font-family="Inter,Segoe UI,sans-serif" font-size="30" font-weight="750">3</text>
+  <text x="18" y="140" fill="#6E7681" font-family="Inter,Segoe UI,sans-serif" font-size="10">Deployed and accessible</text>
 </g><g transform="translate(998 28)">
   <rect width="184" height="154" rx="12" fill="#161B22" stroke="#30363D"/>
   <rect width="184" height="3" rx="1.5" fill="#79C0FF"/>
   <g transform="translate(18 18)"><rect x="20" y="25" width="28" height="24" rx="3" fill="none" stroke="#79C0FF" stroke-width="2.2"/><path d="M20 33h28M27 21v8M41 21v8" fill="none" stroke="#79C0FF" stroke-width="2.2" stroke-linecap="round"/></g>
-  <text x="18" y="82" fill="#8B949E" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" letter-spacing="1.25">ACTIVE SINCE</text>
-  <text x="18" y="120" fill="#F0F6FC" font-family="Inter,Segoe UI,sans-serif" font-size="30" font-weight="750">2024</text>
-  <text x="18" y="140" fill="#6E7681" font-family="Inter,Segoe UI,sans-serif" font-size="10">Building in public</text>
+  <text x="18" y="82" fill="#8B949E" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" letter-spacing="1.25">YEARS BUILDING</text>
+  <text x="18" y="120" fill="#F0F6FC" font-family="Inter,Segoe UI,sans-serif" font-size="30" font-weight="750">2+</text>
+  <text x="18" y="140" fill="#6E7681" font-family="Inter,Segoe UI,sans-serif" font-size="10">Learning in public</text>
 </g>
 </svg>

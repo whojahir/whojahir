@@ -57,7 +57,7 @@ def icon(name: str, color: str) -> str:
         "commits": f'<circle cx="25" cy="36" r="5" fill="none" stroke="{color}" stroke-width="2.2"/><circle cx="43" cy="25" r="5" fill="none" stroke="{color}" stroke-width="2.2"/><circle cx="43" cy="47" r="5" fill="none" stroke="{color}" stroke-width="2.2"/><path d="M30 34l8-6M30 38l8 6" fill="none" stroke="{color}" stroke-width="2.2"/>',
         "pulls": f'<circle cx="24" cy="26" r="4" fill="none" stroke="{color}" stroke-width="2.2"/><circle cx="24" cy="46" r="4" fill="none" stroke="{color}" stroke-width="2.2"/><circle cx="44" cy="34" r="4" fill="none" stroke="{color}" stroke-width="2.2"/><path d="M24 30v12M28 26h10a6 6 0 0 1 6 6M38 28l4 4-4 4" fill="none" stroke="{color}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>',
         "stars": f'<path d="m34 21 3.6 7.3 8 1.2-5.8 5.7 1.4 8-7.2-3.8-7.2 3.8 1.4-8-5.8-5.7 8-1.2z" fill="none" stroke="{color}" stroke-width="2.2" stroke-linejoin="round"/>',
-        "rank": f'<path d="M23 45V26m0 0 8 8m-8-8-8 8M43 24h8v22h-8z" fill="none" stroke="{color}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>',
+        "projects": f'<path d="M21 42h10l4-20h10l4 20h10M25 42h30M29 34h22M32 26h16" fill="none" stroke="{color}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 19h14v7H33z" fill="none" stroke="{color}" stroke-width="2.2"/>',
         "calendar": f'<rect x="20" y="25" width="28" height="24" rx="3" fill="none" stroke="{color}" stroke-width="2.2"/><path d="M20 33h28M27 21v8M41 21v8" fill="none" stroke="{color}" stroke-width="2.2" stroke-linecap="round"/>',
     }
     return icons[name]
@@ -84,8 +84,8 @@ def build_svg(cards: list[dict[str, str]]) -> str:
         )
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
-  <title id="title">Jahir Hossain — GitHub Achievements</title>
-  <desc id="desc">Verified GitHub milestones including public repositories, commits, pull requests, stars earned, profile rank, and account age.</desc>
+  <title id="title">Jahir Hossain — GitHub Achievements and Milestones</title>
+  <desc id="desc">Verified GitHub milestones including public repositories, commits, pull requests, stars earned, live projects, and years building in public.</desc>
   <rect width="1200" height="210" rx="14" fill="#0D1117"/>
   <rect x="0.75" y="0.75" width="1198.5" height="208.5" rx="13.25" fill="none" stroke="#30363D"/>
   {''.join(body)}
@@ -97,19 +97,19 @@ def main() -> None:
     description = read_stats_description()
     user = fetch_json(f"https://api.github.com/users/{USERNAME}")
 
-    stats_svg = STATS_PATH.read_text(encoding="utf-8")
-    rank_match = re.search(r"Rank:\s*([A-C][+-]?)", stats_svg)
-    if not rank_match:
-        raise RuntimeError("Could not read GitHub rank from profile/stats.svg.")
+    joined_at = datetime.fromisoformat(user["created_at"].replace("Z", "+00:00"))
+    today = datetime.now(joined_at.tzinfo)
+    anniversary_passed = (today.month, today.day) >= (joined_at.month, joined_at.day)
+    years_building = max(1, today.year - joined_at.year - (0 if anniversary_passed else 1))
+    live_projects = 3
 
-    joined_year = datetime.fromisoformat(user["created_at"].replace("Z", "+00:00")).year
     cards = [
         {"label": "PUBLIC REPOS", "value": user["public_repos"], "caption": "Published on GitHub", "icon": "repos", "color": "#58A6FF"},
         {"label": "TOTAL COMMITS", "value": metric(description, "Total Commits"), "caption": "Across all repositories", "icon": "commits", "color": "#A371F7"},
         {"label": "PULL REQUESTS", "value": metric(description, "Total PRs"), "caption": "Collaborative contributions", "icon": "pulls", "color": "#3FB950"},
         {"label": "STARS EARNED", "value": metric(description, "Total Stars Earned"), "caption": "Recognition from others", "icon": "stars", "color": "#F2CC60"},
-        {"label": "GITHUB RANK", "value": rank_match.group(1), "caption": "Current profile rank", "icon": "rank", "color": "#FF7B72"},
-        {"label": "ACTIVE SINCE", "value": joined_year, "caption": "Building in public", "icon": "calendar", "color": "#79C0FF"},
+        {"label": "LIVE PROJECTS", "value": live_projects, "caption": "Deployed and accessible", "icon": "projects", "color": "#FF7B72"},
+        {"label": "YEARS BUILDING", "value": f"{years_building}+", "caption": "Learning in public", "icon": "calendar", "color": "#79C0FF"},
     ]
     OUTPUT_PATH.write_text(build_svg(cards), encoding="utf-8")
     print(f"Generated {OUTPUT_PATH.relative_to(ROOT)}")

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="620" height="620" viewBox="0 0 620 620" role="img" aria-labelledby="title desc">
-  <title id="title">Animated ASCII portrait of Alhassane Samassekou tipping his graduation cap</title>
-  <desc id="desc">A complete frame-by-frame ASCII character animation of a graduate lifting and replacing his cap.</desc>
+  <title id="title">Animated ASCII portrait of Jahir Hossain</title>
+  <desc id="desc">An animated ASCII-art portrait of Jahir Hossain, MERN Stack Developer.</desc>
   <style>
     .frames { animation:breathe 4.8s ease-in-out 5.5s infinite; transform-origin:310px 310px }
     @keyframes breathe { 0%,100%{opacity:.94} 50%{opacity:1} }
