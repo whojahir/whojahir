@@ -68,6 +68,14 @@ More experiments and learning projects are available in my
 
 ## Technology
 
+### Programming Languages
+
+<p align="center">
+  <a href="https://www.c-programming.org"><img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" height="30" /></a>
+  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" height="30" /></a>
+  <a href="https://www.java.com"><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" height="30" /></a>
+</p>
+
 ### Frontend
 
 <p align="center">
