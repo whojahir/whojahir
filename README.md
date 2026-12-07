@@ -16,11 +16,15 @@
 
 ## About
 
-I'm a B.Tech IT student and MERN Stack Developer working across React,
-Node.js, Express.js, and MongoDB.
+I'm a B.Tech IT student and MERN Stack Developer focused on building dependable,
+maintainable web applications from end to end.
 
-I focus on clear interfaces, reliable APIs, secure authentication, practical
-database design, and straightforward deployment workflows.
+My work spans React interfaces, Node.js and Express APIs, MongoDB data models,
+and authentication. I care about clear code, thoughtful architecture, practical
+solutions, and deployment workflows that remain easy to understand and maintain.
+
+I continue to grow through hands-on projects, learning how to turn ideas into
+reliable products while improving the development experience with every release.
 
 <p align="center">
   <img src="./assets/ascii-portrait.svg" alt="Animated ASCII portrait of Jahir Hossain" width="360" />
