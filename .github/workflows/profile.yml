@@ -31,6 +31,11 @@ jobs:
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Generate achievements card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/generate_achievements.py
+
       - name: Generate contribution streak
         uses: DenverCoder1/github-readme-streak-stats@1dcd805ace733bc9f3a249730cd64da7546be020
         with:
@@ -84,14 +89,14 @@ jobs:
 
       - name: Commit updated metrics
         run: |
-          if git diff --quiet -- profile/stats.svg profile/streak.svg profile/languages.svg profile/snake.svg profile/snake-dark.svg; then
+          if git diff --quiet -- profile/stats.svg profile/achievements.svg profile/streak.svg profile/languages.svg profile/snake.svg profile/snake-dark.svg; then
             echo "Generated metrics are already up to date."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/stats.svg profile/streak.svg profile/languages.svg profile/snake.svg profile/snake-dark.svg
+          git add profile/stats.svg profile/achievements.svg profile/streak.svg profile/languages.svg profile/snake.svg profile/snake-dark.svg
           git commit -m "chore(profile): refresh GitHub metrics"
           git pull --rebase origin main
           git push origin main

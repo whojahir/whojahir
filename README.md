@@ -94,6 +94,12 @@ More experiments and learning projects are available in my
   <a href="https://www.kernel.org"><img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" height="30" /></a>
 </p>
 
+## Achievements & Milestones
+
+<p align="center">
+  <img src="./profile/achievements.svg" alt="Jahir Hossain's verified GitHub achievements and milestones" width="100%" />
+</p>
+
 ## GitHub Activity
 
 <p align="center">
