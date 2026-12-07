@@ -16,8 +16,8 @@
 
 ## About
 
-I'm a B.Tech IT student and MERN Stack Developer focused on building dependable,
-maintainable web applications from end to end.
+I build dependable, maintainable web applications from end to end using modern
+frontend and backend technologies.
 
 My work spans React interfaces, Node.js and Express APIs, MongoDB data models,
 and authentication. I care about clear code, thoughtful architecture, practical
