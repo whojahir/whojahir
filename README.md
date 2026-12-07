@@ -22,6 +22,10 @@ Node.js, Express.js, and MongoDB.
 I focus on clear interfaces, reliable APIs, secure authentication, practical
 database design, and straightforward deployment workflows.
 
+<p align="center">
+  <img src="./assets/ascii-portrait.svg" alt="Animated ASCII portrait of Jahir Hossain" width="360" />
+</p>
+
 ## Selected Work
 
 <table>
