@@ -15,7 +15,7 @@
   <rect width="184" height="3" rx="1.5" fill="#A371F7"/>
   <g transform="translate(18 18)"><circle cx="25" cy="36" r="5" fill="none" stroke="#A371F7" stroke-width="2.2"/><circle cx="43" cy="25" r="5" fill="none" stroke="#A371F7" stroke-width="2.2"/><circle cx="43" cy="47" r="5" fill="none" stroke="#A371F7" stroke-width="2.2"/><path d="M30 34l8-6M30 38l8 6" fill="none" stroke="#A371F7" stroke-width="2.2"/></g>
   <text x="18" y="82" fill="#8B949E" font-family="Inter,Segoe UI,sans-serif" font-size="10" font-weight="700" letter-spacing="1.25">TOTAL COMMITS</text>
-  <text x="18" y="120" fill="#F0F6FC" font-family="Inter,Segoe UI,sans-serif" font-size="30" font-weight="750">370</text>
+  <text x="18" y="120" fill="#F0F6FC" font-family="Inter,Segoe UI,sans-serif" font-size="30" font-weight="750">372</text>
   <text x="18" y="140" fill="#6E7681" font-family="Inter,Segoe UI,sans-serif" font-size="10">Across all repositories</text>
 </g><g transform="translate(410 28)">
   <rect width="184" height="154" rx="12" fill="#161B22" stroke="#30363D"/>
